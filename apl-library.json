@@ -1,20 +1,20 @@
 {
-  "name": "pycatenary",
-  "package": "pycatenary",
-  "version": "1.0.0",
-  "title": "مكتبة pycatenary — مكتبة pycatenary للغة APL للغة APL",
-  "description": "مكتبة pycatenary للغة APL. كلمات عربية للغة APL تلف حزمة pycatenary.",
-  "entry": "pycatenary_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pycatenary"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pycatenary"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pycatenary"
+ "name": "pycatenary",
+ "package": "pycatenary",
+ "version": "1.0.0",
+ "title": "مكتبة pycatenary للغة APL",
+ "description": "مكتبة pycatenary للغة APL. كلمات عربية للغة APL تلف حزمة pycatenary.",
+ "entry": "pycatenary_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pycatenary"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pycatenary"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pycatenary"
 }
